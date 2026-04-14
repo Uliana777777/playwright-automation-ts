@@ -1,0 +1,23 @@
+{
+  "name": "playwright-automation-ts",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+"tests:headless": "npx playwright test",
+"tests:headed": "npx playwright test --headed",
+"test:specific:headless": "npx playwright test --grep fileName.spec.ts",
+"test:specific:headed": "npx playwright test --headed --grep fixtures.spec.ts",
+"test:tag:headless": "npx playwright test --grep @wip",
+"test:tag:headed": "npx playwright test --headed --grep @custom-fixture",
+"test-smoke": "npx playwright test --grep @smoke",
+"report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  }
+}
